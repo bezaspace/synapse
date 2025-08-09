@@ -30,30 +30,26 @@ export function MainNav() {
       <SidebarContent>
         <SidebarMenu>
           <SidebarMenuItem>
-            <Link href="/" legacyBehavior passHref>
+            <Link href="/" passHref>
               <SidebarMenuButton
-                asChild
+                as="a"
                 isActive={pathname === "/"}
                 tooltip="Workspace"
               >
-                <a>
-                  <LayoutDashboard />
-                  <span>Workspace</span>
-                </a>
+                <LayoutDashboard />
+                <span>Workspace</span>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <Link href="/library" legacyBehavior passHref>
+            <Link href="/library" passHref>
               <SidebarMenuButton
-                asChild
+                as="a"
                 isActive={pathname === "/library"}
                 tooltip="Library"
               >
-                <a>
-                  <Library />
-                  <span>Library & Cases</span>
-                </a>
+                <Library />
+                <span>Library & Cases</span>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
