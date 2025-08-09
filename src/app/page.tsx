@@ -1,5 +1,5 @@
 import { ChatPanel } from '@/components/chat-panel'
-import { ImagingViewer } from '@/components/imaging-viewer'
+import { SourcesViewer } from '@/components/sources-viewer'
 
 export default function WorkspacePage() {
   return (
@@ -8,7 +8,7 @@ export default function WorkspacePage() {
         <ChatPanel />
       </div>
       <div className="lg:w-[40%] xl:w-[35%] p-4 lg:p-6 bg-card/50">
-        <ImagingViewer />
+        <SourcesViewer />
       </div>
     </div>
   )
